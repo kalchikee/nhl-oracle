@@ -54728,6 +54728,170 @@
         }
       ],
       "results_recorded": true
+    },
+    {
+      "date": "2026-11-29",
+      "predictions": [
+        {
+          "game_date": "2026-11-29",
+          "game_time_utc": "2026-11-29T22:00:00Z",
+          "home_team": "BOS",
+          "away_team": "VAN",
+          "home_name": "Boston Bruins",
+          "away_name": "Vancouver Canucks",
+          "home_prob": 0.8479,
+          "away_prob": 0.1521,
+          "pick_team": "BOS",
+          "pick_prob": 0.8479,
+          "tier": "EXTREME CONVICTION",
+          "tier_emoji": "\ud83d\udd25",
+          "mc": {
+            "home_win_pct": 0.7624,
+            "home_reg_win_pct": 0.6793,
+            "away_win_pct": 0.2376,
+            "away_reg_win_pct": 0.1898,
+            "avg_total_goals": 6.8,
+            "home_shutout_pct": 0.0837,
+            "away_shutout_pct": 0.0151,
+            "most_likely_score": [
+              4,
+              2
+            ],
+            "lambda_home": 4.25,
+            "lambda_away": 2.529
+          },
+          "lr_prob": 0.8939,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Swayman",
+            "away": "Meril\u00e4inen",
+            "home_gsax": 5.03,
+            "away_gsax": 0.0
+          },
+          "features": {
+            "elo_diff": 105.4832,
+            "pts_pct_diff": 0.3879,
+            "pythagorean_diff": 0.337,
+            "gf_pg_diff": 0.69,
+            "ga_pg_diff": -1.7086,
+            "gd_pg_diff": 2.3986,
+            "pp_pct_diff": -0.0045,
+            "pk_pct_diff": 0.2138,
+            "l10_pts_diff": 0.3033,
+            "l5_pts_diff": 0.3033,
+            "reg_win_pct_diff": 0.3729,
+            "home_split_diff": 0.3187,
+            "streak_diff": 1.0,
+            "xgf_pct_diff": 0.1,
+            "cf_pct_diff": 0.04,
+            "pdo_diff": 0.048,
+            "goalie_gsax_diff": 5.03,
+            "rest_days_diff": -15.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.8437
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2026-11-29",
+          "game_time_utc": "2026-11-29T19:00:00Z",
+          "home_team": "CHI",
+          "away_team": "MIN",
+          "home_name": "Chicago Blackhawks",
+          "away_name": "Minnesota Wild",
+          "home_prob": 0.1717,
+          "away_prob": 0.8283,
+          "pick_team": "MIN",
+          "pick_prob": 0.8283,
+          "tier": "EXTREME CONVICTION",
+          "tier_emoji": "\ud83d\udd25",
+          "mc": {
+            "home_win_pct": 0.1966,
+            "home_reg_win_pct": 0.1526,
+            "away_win_pct": 0.8034,
+            "away_reg_win_pct": 0.7169,
+            "avg_total_goals": 6.0,
+            "home_shutout_pct": 0.0195,
+            "away_shutout_pct": 0.1266,
+            "most_likely_score": [
+              1,
+              3
+            ],
+            "lambda_home": 2.041,
+            "lambda_away": 3.99
+          },
+          "lr_prob": 0.1583,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Knight",
+            "away": "Wallstedt",
+            "home_gsax": 2.2,
+            "away_gsax": 16.39
+          },
+          "features": {
+            "elo_diff": -133.4385,
+            "pts_pct_diff": -0.3269,
+            "pythagorean_diff": -0.3693,
+            "gf_pg_diff": -0.9533,
+            "ga_pg_diff": 1.4121,
+            "gd_pg_diff": -2.3654,
+            "pp_pct_diff": 0.0017,
+            "pk_pct_diff": 0.0073,
+            "l10_pts_diff": -0.2248,
+            "l5_pts_diff": -0.2248,
+            "reg_win_pct_diff": -0.3379,
+            "home_split_diff": -0.2143,
+            "streak_diff": 4.5,
+            "xgf_pct_diff": -0.13,
+            "cf_pct_diff": -0.05,
+            "pdo_diff": -0.0455,
+            "goalie_gsax_diff": -14.19,
+            "rest_days_diff": 28.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.1964
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        }
+      ],
+      "results_recorded": false
     }
   ],
   "season_record": {

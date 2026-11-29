@@ -1,0 +1,45 @@
+{
+  "sport": "NHL",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T12:05:08Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-11-29-VAN-BOS",
+      "home": "BOS",
+      "away": "VAN",
+      "pickedTeam": "BOS",
+      "pickedSide": "home",
+      "modelProb": 0.8479,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Boston Bruins",
+        "awayName": "Vancouver Canucks",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-11-29T22:00:00Z"
+      },
+      "startTime": "2026-11-29T22:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-11-29-MIN-CHI",
+      "home": "CHI",
+      "away": "MIN",
+      "pickedTeam": "MIN",
+      "pickedSide": "away",
+      "modelProb": 0.8283,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Chicago Blackhawks",
+        "awayName": "Minnesota Wild",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-11-29T19:00:00Z"
+      },
+      "startTime": "2026-11-29T19:00:00Z",
+      "edge": 0.0
+    }
+  ]
+}
