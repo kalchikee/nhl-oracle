@@ -1,0 +1,64 @@
+{
+  "sport": "NHL",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T12:05:47Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-11-30-CAR-NYR",
+      "home": "NYR",
+      "away": "CAR",
+      "pickedTeam": "CAR",
+      "pickedSide": "away",
+      "modelProb": 0.7757,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "New York Rangers",
+        "awayName": "Carolina Hurricanes",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-01T00:00:00Z"
+      },
+      "startTime": "2026-12-01T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-11-30-CHI-WPG",
+      "home": "WPG",
+      "away": "CHI",
+      "pickedTeam": "WPG",
+      "pickedSide": "home",
+      "modelProb": 0.6735,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Winnipeg Jets",
+        "awayName": "Chicago Blackhawks",
+        "tier": "HIGH CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-01T00:30:00Z"
+      },
+      "startTime": "2026-12-01T00:30:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-11-30-MTL-UTA",
+      "home": "UTA",
+      "away": "MTL",
+      "pickedTeam": "MTL",
+      "pickedSide": "away",
+      "modelProb": 0.6462,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "Utah Mammoth",
+        "awayName": "Montr\u00e9al Canadiens",
+        "tier": "HIGH CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-01T02:30:00Z"
+      },
+      "startTime": "2026-12-01T02:30:00Z",
+      "edge": 0.0
+    }
+  ]
+}
