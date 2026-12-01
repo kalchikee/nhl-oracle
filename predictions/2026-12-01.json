@@ -1,0 +1,159 @@
+{
+  "sport": "NHL",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T12:07:33Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-12-01-MIN-ANA",
+      "home": "ANA",
+      "away": "MIN",
+      "pickedTeam": "MIN",
+      "pickedSide": "away",
+      "modelProb": 0.85,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Anaheim Ducks",
+        "awayName": "Minnesota Wild",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-02T03:00:00Z"
+      },
+      "startTime": "2026-12-02T03:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-01-SJS-NJD",
+      "home": "NJD",
+      "away": "SJS",
+      "pickedTeam": "NJD",
+      "pickedSide": "home",
+      "modelProb": 0.7214,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "New Jersey Devils",
+        "awayName": "San Jose Sharks",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-02T00:30:00Z"
+      },
+      "startTime": "2026-12-02T00:30:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-01-DAL-SEA",
+      "home": "SEA",
+      "away": "DAL",
+      "pickedTeam": "DAL",
+      "pickedSide": "away",
+      "modelProb": 0.6949,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Seattle Kraken",
+        "awayName": "Dallas Stars",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-02T02:40:00Z"
+      },
+      "startTime": "2026-12-02T02:40:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-01-VAN-WSH",
+      "home": "WSH",
+      "away": "VAN",
+      "pickedTeam": "WSH",
+      "pickedSide": "home",
+      "modelProb": 0.6717,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Washington Capitals",
+        "awayName": "Vancouver Canucks",
+        "tier": "HIGH CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-02T00:00:00Z"
+      },
+      "startTime": "2026-12-02T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-01-BUF-EDM",
+      "home": "EDM",
+      "away": "BUF",
+      "pickedTeam": "EDM",
+      "pickedSide": "home",
+      "modelProb": 0.6614,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "Edmonton Oilers",
+        "awayName": "Buffalo Sabres",
+        "tier": "HIGH CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-02T01:00:00Z"
+      },
+      "startTime": "2026-12-02T01:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-01-CGY-DET",
+      "home": "DET",
+      "away": "CGY",
+      "pickedTeam": "DET",
+      "pickedSide": "home",
+      "modelProb": 0.6268,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "Detroit Red Wings",
+        "awayName": "Calgary Flames",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-02T00:00:00Z"
+      },
+      "startTime": "2026-12-02T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-01-VGK-LAK",
+      "home": "LAK",
+      "away": "VGK",
+      "pickedTeam": "VGK",
+      "pickedSide": "away",
+      "modelProb": 0.626,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "Los Angeles Kings",
+        "awayName": "Vegas Golden Knights",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-02T03:00:00Z"
+      },
+      "startTime": "2026-12-02T03:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-01-FLA-NYI",
+      "home": "NYI",
+      "away": "FLA",
+      "pickedTeam": "NYI",
+      "pickedSide": "home",
+      "modelProb": 0.6016,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "New York Islanders",
+        "awayName": "Florida Panthers",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-02T00:00:00Z"
+      },
+      "startTime": "2026-12-02T00:00:00Z",
+      "edge": 0.0
+    }
+  ]
+}
