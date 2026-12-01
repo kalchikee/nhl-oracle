@@ -54981,7 +54981,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 0,
+          "actual_away_score": 5,
+          "actual_winner": "CAR",
+          "correct": true
         },
         {
           "game_date": "2026-11-30",
@@ -55060,7 +55064,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 2,
+          "actual_away_score": 3,
+          "actual_winner": "CHI",
+          "correct": false
         },
         {
           "game_date": "2026-11-30",
@@ -55139,7 +55147,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 1,
+          "actual_away_score": 0,
+          "actual_winner": "UTA",
+          "correct": false
         },
         {
           "game_date": "2026-11-30",
@@ -55218,7 +55230,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 3,
+          "actual_away_score": 2,
+          "actual_winner": "TOR",
+          "correct": true
         },
         {
           "game_date": "2026-11-30",
@@ -55297,7 +55313,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 3,
+          "actual_away_score": 5,
+          "actual_winner": "CBJ",
+          "correct": true
         },
         {
           "game_date": "2026-11-30",
@@ -55376,17 +55396,21 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 2,
+          "actual_away_score": 3,
+          "actual_winner": "OTT",
+          "correct": true
         }
       ],
-      "results_recorded": false
+      "results_recorded": true
     }
   ],
   "season_record": {
-    "total": 651,
-    "correct": 383,
-    "high_conv_total": 310,
-    "high_conv_correct": 192,
+    "total": 657,
+    "correct": 387,
+    "high_conv_total": 313,
+    "high_conv_correct": 193,
     "rec_total": 0,
     "rec_correct": 0
   }
