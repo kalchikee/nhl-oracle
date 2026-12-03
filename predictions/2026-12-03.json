@@ -1,0 +1,216 @@
+{
+  "sport": "NHL",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T14:13:49Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-12-03-CBJ-CAR",
+      "home": "CAR",
+      "away": "CBJ",
+      "pickedTeam": "CAR",
+      "pickedSide": "home",
+      "modelProb": 0.85,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Carolina Hurricanes",
+        "awayName": "Columbus Blue Jackets",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-04T00:00:00Z"
+      },
+      "startTime": "2026-12-04T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-03-COL-DET",
+      "home": "DET",
+      "away": "COL",
+      "pickedTeam": "COL",
+      "pickedSide": "away",
+      "modelProb": 0.7807,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Detroit Red Wings",
+        "awayName": "Colorado Avalanche",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-04T00:00:00Z"
+      },
+      "startTime": "2026-12-04T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-03-MIN-LAK",
+      "home": "LAK",
+      "away": "MIN",
+      "pickedTeam": "MIN",
+      "pickedSide": "away",
+      "modelProb": 0.7657,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Los Angeles Kings",
+        "awayName": "Minnesota Wild",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-04T03:00:00Z"
+      },
+      "startTime": "2026-12-04T03:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-03-CHI-NSH",
+      "home": "NSH",
+      "away": "CHI",
+      "pickedTeam": "NSH",
+      "pickedSide": "home",
+      "modelProb": 0.734,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Nashville Predators",
+        "awayName": "Chicago Blackhawks",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-04T01:00:00Z"
+      },
+      "startTime": "2026-12-04T01:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-03-SJS-NYR",
+      "home": "NYR",
+      "away": "SJS",
+      "pickedTeam": "NYR",
+      "pickedSide": "home",
+      "modelProb": 0.7265,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "New York Rangers",
+        "awayName": "San Jose Sharks",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-04T00:00:00Z"
+      },
+      "startTime": "2026-12-04T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-03-DAL-SEA",
+      "home": "SEA",
+      "away": "DAL",
+      "pickedTeam": "DAL",
+      "pickedSide": "away",
+      "modelProb": 0.694,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Seattle Kraken",
+        "awayName": "Dallas Stars",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-04T03:00:00Z"
+      },
+      "startTime": "2026-12-04T03:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-03-NYI-PHI",
+      "home": "PHI",
+      "away": "NYI",
+      "pickedTeam": "NYI",
+      "pickedSide": "away",
+      "modelProb": 0.6855,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Philadelphia Flyers",
+        "awayName": "New York Islanders",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-04T00:30:00Z"
+      },
+      "startTime": "2026-12-04T00:30:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-03-WSH-EDM",
+      "home": "EDM",
+      "away": "WSH",
+      "pickedTeam": "EDM",
+      "pickedSide": "home",
+      "modelProb": 0.6675,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "Edmonton Oilers",
+        "awayName": "Washington Capitals",
+        "tier": "HIGH CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-04T01:00:00Z"
+      },
+      "startTime": "2026-12-04T01:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-03-UTA-VGK",
+      "home": "VGK",
+      "away": "UTA",
+      "pickedTeam": "VGK",
+      "pickedSide": "home",
+      "modelProb": 0.6355,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "Vegas Golden Knights",
+        "awayName": "Utah Mammoth",
+        "tier": "HIGH CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-04T03:00:00Z"
+      },
+      "startTime": "2026-12-04T03:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-03-BUF-CGY",
+      "home": "CGY",
+      "away": "BUF",
+      "pickedTeam": "BUF",
+      "pickedSide": "away",
+      "modelProb": 0.6125,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "Calgary Flames",
+        "awayName": "Buffalo Sabres",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-04T01:00:00Z"
+      },
+      "startTime": "2026-12-04T01:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-03-FLA-TOR",
+      "home": "TOR",
+      "away": "FLA",
+      "pickedTeam": "FLA",
+      "pickedSide": "away",
+      "modelProb": 0.6014,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "Toronto Maple Leafs",
+        "awayName": "Florida Panthers",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-04T00:00:00Z"
+      },
+      "startTime": "2026-12-04T00:00:00Z",
+      "edge": 0.0
+    }
+  ]
+}
