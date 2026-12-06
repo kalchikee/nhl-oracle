@@ -1,0 +1,45 @@
+{
+  "sport": "NHL",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T19:43:47Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-12-06-EDM-CHI",
+      "home": "CHI",
+      "away": "EDM",
+      "pickedTeam": "EDM",
+      "pickedSide": "away",
+      "modelProb": 0.7226,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Chicago Blackhawks",
+        "awayName": "Edmonton Oilers",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-07T00:00:00Z"
+      },
+      "startTime": "2026-12-07T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-06-SJS-PIT",
+      "home": "PIT",
+      "away": "SJS",
+      "pickedTeam": "PIT",
+      "pickedSide": "home",
+      "modelProb": 0.5843,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "Pittsburgh Penguins",
+        "awayName": "San Jose Sharks",
+        "tier": "LEAN",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-06T20:00:00Z"
+      },
+      "startTime": "2026-12-06T20:00:00Z",
+      "edge": 0.0
+    }
+  ]
+}
