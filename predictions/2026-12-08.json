@@ -1,0 +1,102 @@
+{
+  "sport": "NHL",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T01:00:57Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-12-08-NSH-CGY",
+      "home": "CGY",
+      "away": "NSH",
+      "pickedTeam": "NSH",
+      "pickedSide": "away",
+      "modelProb": 0.7527,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Calgary Flames",
+        "awayName": "Nashville Predators",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-09T01:00:00Z"
+      },
+      "startTime": "2026-12-09T01:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-08-ANA-OTT",
+      "home": "OTT",
+      "away": "ANA",
+      "pickedTeam": "OTT",
+      "pickedSide": "home",
+      "modelProb": 0.7504,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Ottawa Senators",
+        "awayName": "Anaheim Ducks",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-09T00:00:00Z"
+      },
+      "startTime": "2026-12-09T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-08-NYR-CAR",
+      "home": "CAR",
+      "away": "NYR",
+      "pickedTeam": "CAR",
+      "pickedSide": "home",
+      "modelProb": 0.7338,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Carolina Hurricanes",
+        "awayName": "New York Rangers",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-09T00:00:00Z"
+      },
+      "startTime": "2026-12-09T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-08-EDM-MIN",
+      "home": "MIN",
+      "away": "EDM",
+      "pickedTeam": "MIN",
+      "pickedSide": "home",
+      "modelProb": 0.6576,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "Minnesota Wild",
+        "awayName": "Edmonton Oilers",
+        "tier": "HIGH CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-09T01:00:00Z"
+      },
+      "startTime": "2026-12-09T01:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-08-PHI-WPG",
+      "home": "WPG",
+      "away": "PHI",
+      "pickedTeam": "WPG",
+      "pickedSide": "home",
+      "modelProb": 0.5919,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "Winnipeg Jets",
+        "awayName": "Philadelphia Flyers",
+        "tier": "LEAN",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-09T00:00:00Z"
+      },
+      "startTime": "2026-12-09T00:00:00Z",
+      "edge": 0.0
+    }
+  ]
+}
