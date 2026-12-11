@@ -1,0 +1,83 @@
+{
+  "sport": "NHL",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T05:02:10Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-12-11-NYI-CAR",
+      "home": "CAR",
+      "away": "NYI",
+      "pickedTeam": "CAR",
+      "pickedSide": "home",
+      "modelProb": 0.7514,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Carolina Hurricanes",
+        "awayName": "New York Islanders",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-12T00:00:00Z"
+      },
+      "startTime": "2026-12-12T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-11-NYR-DET",
+      "home": "DET",
+      "away": "NYR",
+      "pickedTeam": "NYR",
+      "pickedSide": "away",
+      "modelProb": 0.6954,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Detroit Red Wings",
+        "awayName": "New York Rangers",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-12T00:00:00Z"
+      },
+      "startTime": "2026-12-12T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-11-CGY-PHI",
+      "home": "PHI",
+      "away": "CGY",
+      "pickedTeam": "PHI",
+      "pickedSide": "home",
+      "modelProb": 0.6208,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "Philadelphia Flyers",
+        "awayName": "Calgary Flames",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-12T00:00:00Z"
+      },
+      "startTime": "2026-12-12T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-11-LAK-SJS",
+      "home": "SJS",
+      "away": "LAK",
+      "pickedTeam": "LAK",
+      "pickedSide": "away",
+      "modelProb": 0.5943,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "San Jose Sharks",
+        "awayName": "Los Angeles Kings",
+        "tier": "LEAN",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-12T03:00:00Z"
+      },
+      "startTime": "2026-12-12T03:00:00Z",
+      "edge": 0.0
+    }
+  ]
+}
