@@ -59884,7 +59884,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 1,
+          "actual_away_score": 5,
+          "actual_winner": "NSH",
+          "correct": true
         },
         {
           "game_date": "2026-12-10",
@@ -59963,7 +59967,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 2,
+          "actual_away_score": 3,
+          "actual_winner": "CGY",
+          "correct": false
         },
         {
           "game_date": "2026-12-10",
@@ -60042,7 +60050,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 2,
+          "actual_away_score": 0,
+          "actual_winner": "FLA",
+          "correct": true
         },
         {
           "game_date": "2026-12-10",
@@ -60121,7 +60133,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 7,
+          "actual_away_score": 4,
+          "actual_winner": "CBJ",
+          "correct": false
         },
         {
           "game_date": "2026-12-10",
@@ -60200,7 +60216,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 3,
+          "actual_away_score": 4,
+          "actual_winner": "ANA",
+          "correct": false
         },
         {
           "game_date": "2026-12-10",
@@ -60279,7 +60299,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 1,
+          "actual_away_score": 3,
+          "actual_winner": "EDM",
+          "correct": true
         },
         {
           "game_date": "2026-12-10",
@@ -60358,7 +60382,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 3,
+          "actual_away_score": 1,
+          "actual_winner": "UTA",
+          "correct": false
         },
         {
           "game_date": "2026-12-10",
@@ -60437,7 +60465,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 5,
+          "actual_away_score": 2,
+          "actual_winner": "WPG",
+          "correct": true
         },
         {
           "game_date": "2026-12-10",
@@ -60516,7 +60548,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 5,
+          "actual_away_score": 2,
+          "actual_winner": "OTT",
+          "correct": true
         },
         {
           "game_date": "2026-12-10",
@@ -60595,7 +60631,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 1,
+          "actual_away_score": 5,
+          "actual_winner": "BOS",
+          "correct": false
         },
         {
           "game_date": "2026-12-10",
@@ -60674,10 +60714,14 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 3,
+          "actual_away_score": 6,
+          "actual_winner": "WSH",
+          "correct": true
         }
       ],
-      "results_recorded": false
+      "results_recorded": true
     },
     {
       "date": "2026-12-11",
@@ -61003,10 +61047,10 @@
     }
   ],
   "season_record": {
-    "total": 701,
-    "correct": 418,
-    "high_conv_total": 336,
-    "high_conv_correct": 210,
+    "total": 712,
+    "correct": 424,
+    "high_conv_total": 345,
+    "high_conv_correct": 215,
     "rec_total": 0,
     "rec_correct": 0
   }
