@@ -1,0 +1,45 @@
+{
+  "sport": "NHL",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T03:37:11Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-12-13-BOS-CAR",
+      "home": "CAR",
+      "away": "BOS",
+      "pickedTeam": "CAR",
+      "pickedSide": "home",
+      "modelProb": 0.7829,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Carolina Hurricanes",
+        "awayName": "Boston Bruins",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-13T18:00:00Z"
+      },
+      "startTime": "2026-12-13T18:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-13-TBL-STL",
+      "home": "STL",
+      "away": "TBL",
+      "pickedTeam": "STL",
+      "pickedSide": "home",
+      "modelProb": 0.6136,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "St. Louis Blues",
+        "awayName": "Tampa Bay Lightning",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-14T01:00:00Z"
+      },
+      "startTime": "2026-12-14T01:00:00Z",
+      "edge": 0.0
+    }
+  ]
+}
