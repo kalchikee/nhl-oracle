@@ -1,0 +1,64 @@
+{
+  "sport": "NHL",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T02:59:36Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-12-14-BUF-OTT",
+      "home": "OTT",
+      "away": "BUF",
+      "pickedTeam": "OTT",
+      "pickedSide": "home",
+      "modelProb": 0.738,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Ottawa Senators",
+        "awayName": "Buffalo Sabres",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-14T19:00:00Z"
+      },
+      "startTime": "2026-12-14T19:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-14-UTA-COL",
+      "home": "COL",
+      "away": "UTA",
+      "pickedTeam": "COL",
+      "pickedSide": "home",
+      "modelProb": 0.6945,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Colorado Avalanche",
+        "awayName": "Utah Mammoth",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-15T02:00:00Z"
+      },
+      "startTime": "2026-12-15T02:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-14-FLA-PHI",
+      "home": "PHI",
+      "away": "FLA",
+      "pickedTeam": "FLA",
+      "pickedSide": "away",
+      "modelProb": 0.6877,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Philadelphia Flyers",
+        "awayName": "Florida Panthers",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-15T00:00:00Z"
+      },
+      "startTime": "2026-12-15T00:00:00Z",
+      "edge": 0.0
+    }
+  ]
+}
