@@ -1,7 +1,7 @@
 {
   "sport": "NHL",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T05:26:44Z",
+  "generatedAt": "2026-12-16T20:38:46Z",
   "picks": [
     {
       "gameId": "nhl-2026-12-16-SJS-VGK",
@@ -9,7 +9,7 @@
       "away": "SJS",
       "pickedTeam": "VGK",
       "pickedSide": "home",
-      "modelProb": 0.7494,
+      "modelProb": 0.7459,
       "confidenceTier": "extreme",
       "extra": {
         "homeName": "Vegas Golden Knights",
@@ -28,7 +28,7 @@
       "away": "NYR",
       "pickedTeam": "NYR",
       "pickedSide": "away",
-      "modelProb": 0.6254,
+      "modelProb": 0.6255,
       "confidenceTier": "medium",
       "extra": {
         "homeName": "Philadelphia Flyers",
@@ -47,12 +47,12 @@
       "away": "NYI",
       "pickedTeam": "COL",
       "pickedSide": "home",
-      "modelProb": 0.612,
+      "modelProb": 0.5863,
       "confidenceTier": "low",
       "extra": {
         "homeName": "Colorado Avalanche",
         "awayName": "New York Islanders",
-        "tier": "STRONG",
+        "tier": "LEAN",
         "modelUsed": "ensemble_lr+xgb",
         "recommendBet": false,
         "gameTimeUtc": "2026-12-17T02:00:00Z"
