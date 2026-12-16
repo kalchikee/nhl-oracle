@@ -1,0 +1,64 @@
+{
+  "sport": "NHL",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T05:26:44Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-12-16-SJS-VGK",
+      "home": "VGK",
+      "away": "SJS",
+      "pickedTeam": "VGK",
+      "pickedSide": "home",
+      "modelProb": 0.7494,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Vegas Golden Knights",
+        "awayName": "San Jose Sharks",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-17T03:00:00Z"
+      },
+      "startTime": "2026-12-17T03:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-16-NYR-PHI",
+      "home": "PHI",
+      "away": "NYR",
+      "pickedTeam": "NYR",
+      "pickedSide": "away",
+      "modelProb": 0.6254,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "Philadelphia Flyers",
+        "awayName": "New York Rangers",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-17T00:30:00Z"
+      },
+      "startTime": "2026-12-17T00:30:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-16-NYI-COL",
+      "home": "COL",
+      "away": "NYI",
+      "pickedTeam": "COL",
+      "pickedSide": "home",
+      "modelProb": 0.612,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "Colorado Avalanche",
+        "awayName": "New York Islanders",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-17T02:00:00Z"
+      },
+      "startTime": "2026-12-17T02:00:00Z",
+      "edge": 0.0
+    }
+  ]
+}
