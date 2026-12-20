@@ -65562,7 +65562,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 4,
+          "actual_away_score": 1,
+          "actual_winner": "FLA",
+          "correct": true
         },
         {
           "game_date": "2026-12-19",
@@ -65641,7 +65645,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 5,
+          "actual_away_score": 2,
+          "actual_winner": "NJD",
+          "correct": true
         },
         {
           "game_date": "2026-12-19",
@@ -65720,7 +65728,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 3,
+          "actual_away_score": 4,
+          "actual_winner": "MTL",
+          "correct": false
         },
         {
           "game_date": "2026-12-19",
@@ -65799,7 +65811,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 1,
+          "actual_away_score": 5,
+          "actual_winner": "TBL",
+          "correct": true
         },
         {
           "game_date": "2026-12-19",
@@ -65878,7 +65894,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 3,
+          "actual_away_score": 2,
+          "actual_winner": "EDM",
+          "correct": true
         },
         {
           "game_date": "2026-12-19",
@@ -65957,7 +65977,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 4,
+          "actual_away_score": 2,
+          "actual_winner": "WPG",
+          "correct": false
         },
         {
           "game_date": "2026-12-19",
@@ -66036,7 +66060,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 2,
+          "actual_away_score": 5,
+          "actual_winner": "STL",
+          "correct": true
         },
         {
           "game_date": "2026-12-19",
@@ -66115,7 +66143,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 6,
+          "actual_away_score": 5,
+          "actual_winner": "CBJ",
+          "correct": true
         },
         {
           "game_date": "2026-12-19",
@@ -66194,17 +66226,21 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 1,
+          "actual_away_score": 2,
+          "actual_winner": "SJS",
+          "correct": true
         }
       ],
-      "results_recorded": false
+      "results_recorded": true
     }
   ],
   "season_record": {
-    "total": 764,
-    "correct": 454,
-    "high_conv_total": 374,
-    "high_conv_correct": 231,
+    "total": 773,
+    "correct": 461,
+    "high_conv_total": 381,
+    "high_conv_correct": 236,
     "rec_total": 0,
     "rec_correct": 0
   }
