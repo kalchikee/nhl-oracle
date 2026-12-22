@@ -67068,7 +67068,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 4,
+          "actual_away_score": 1,
+          "actual_winner": "VGK",
+          "correct": false
         },
         {
           "game_date": "2026-12-21",
@@ -67147,7 +67151,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 5,
+          "actual_away_score": 1,
+          "actual_winner": "VAN",
+          "correct": false
         },
         {
           "game_date": "2026-12-21",
@@ -67226,7 +67234,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 5,
+          "actual_away_score": 7,
+          "actual_winner": "STL",
+          "correct": true
         },
         {
           "game_date": "2026-12-21",
@@ -67305,7 +67317,11 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 0,
+          "actual_away_score": 3,
+          "actual_winner": "WSH",
+          "correct": false
         },
         {
           "game_date": "2026-12-21",
@@ -67384,16 +67400,20 @@
           },
           "b2b_home": false,
           "b2b_away": false,
-          "model_used": "ensemble_lr+xgb"
+          "model_used": "ensemble_lr+xgb",
+          "actual_home_score": 3,
+          "actual_away_score": 4,
+          "actual_winner": "CBJ",
+          "correct": false
         }
       ],
-      "results_recorded": false
+      "results_recorded": true
     }
   ],
   "season_record": {
-    "total": 782,
-    "correct": 467,
-    "high_conv_total": 387,
+    "total": 787,
+    "correct": 468,
+    "high_conv_total": 389,
     "high_conv_correct": 240,
     "rec_total": 0,
     "rec_correct": 0
