@@ -1,0 +1,159 @@
+{
+  "sport": "NHL",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T17:11:27Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-12-26-PIT-CAR",
+      "home": "CAR",
+      "away": "PIT",
+      "pickedTeam": "CAR",
+      "pickedSide": "home",
+      "modelProb": 0.8181,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Carolina Hurricanes",
+        "awayName": "Pittsburgh Penguins",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-27T00:00:00Z"
+      },
+      "startTime": "2026-12-27T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-26-DET-NSH",
+      "home": "NSH",
+      "away": "DET",
+      "pickedTeam": "NSH",
+      "pickedSide": "home",
+      "modelProb": 0.7872,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Nashville Predators",
+        "awayName": "Detroit Red Wings",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-27T00:00:00Z"
+      },
+      "startTime": "2026-12-27T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-26-TOR-MTL",
+      "home": "MTL",
+      "away": "TOR",
+      "pickedTeam": "MTL",
+      "pickedSide": "home",
+      "modelProb": 0.7082,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Montr\u00e9al Canadiens",
+        "awayName": "Toronto Maple Leafs",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-27T00:00:00Z"
+      },
+      "startTime": "2026-12-27T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-26-NJD-BUF",
+      "home": "BUF",
+      "away": "NJD",
+      "pickedTeam": "NJD",
+      "pickedSide": "away",
+      "modelProb": 0.6884,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Buffalo Sabres",
+        "awayName": "New Jersey Devils",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-27T00:00:00Z"
+      },
+      "startTime": "2026-12-27T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-26-WPG-MIN",
+      "home": "MIN",
+      "away": "WPG",
+      "pickedTeam": "MIN",
+      "pickedSide": "home",
+      "modelProb": 0.6819,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Minnesota Wild",
+        "awayName": "Winnipeg Jets",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-27T00:00:00Z"
+      },
+      "startTime": "2026-12-27T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-26-VGK-SJS",
+      "home": "SJS",
+      "away": "VGK",
+      "pickedTeam": "VGK",
+      "pickedSide": "away",
+      "modelProb": 0.6489,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "San Jose Sharks",
+        "awayName": "Vegas Golden Knights",
+        "tier": "HIGH CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-27T03:00:00Z"
+      },
+      "startTime": "2026-12-27T03:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-26-NYI-BOS",
+      "home": "BOS",
+      "away": "NYI",
+      "pickedTeam": "NYI",
+      "pickedSide": "away",
+      "modelProb": 0.6141,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "Boston Bruins",
+        "awayName": "New York Islanders",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-27T00:00:00Z"
+      },
+      "startTime": "2026-12-27T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-26-CBJ-WSH",
+      "home": "WSH",
+      "away": "CBJ",
+      "pickedTeam": "WSH",
+      "pickedSide": "home",
+      "modelProb": 0.61,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "Washington Capitals",
+        "awayName": "Columbus Blue Jackets",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-27T01:00:00Z"
+      },
+      "startTime": "2026-12-27T01:00:00Z",
+      "edge": 0.0
+    }
+  ]
+}
