@@ -1,0 +1,121 @@
+{
+  "sport": "NHL",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T17:40:08Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-12-27-COL-ANA",
+      "home": "ANA",
+      "away": "COL",
+      "pickedTeam": "COL",
+      "pickedSide": "away",
+      "modelProb": 0.7692,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Anaheim Ducks",
+        "awayName": "Colorado Avalanche",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-28T01:00:00Z"
+      },
+      "startTime": "2026-12-28T01:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-27-BOS-NJD",
+      "home": "NJD",
+      "away": "BOS",
+      "pickedTeam": "NJD",
+      "pickedSide": "home",
+      "modelProb": 0.7577,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "New Jersey Devils",
+        "awayName": "Boston Bruins",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-28T00:00:00Z"
+      },
+      "startTime": "2026-12-28T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-27-EDM-CBJ",
+      "home": "CBJ",
+      "away": "EDM",
+      "pickedTeam": "EDM",
+      "pickedSide": "away",
+      "modelProb": 0.7176,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Columbus Blue Jackets",
+        "awayName": "Edmonton Oilers",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-27T23:00:00Z"
+      },
+      "startTime": "2026-12-27T23:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-27-NYR-STL",
+      "home": "STL",
+      "away": "NYR",
+      "pickedTeam": "STL",
+      "pickedSide": "home",
+      "modelProb": 0.7058,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "St. Louis Blues",
+        "awayName": "New York Rangers",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-27T22:00:00Z"
+      },
+      "startTime": "2026-12-27T22:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-27-PHI-CHI",
+      "home": "CHI",
+      "away": "PHI",
+      "pickedTeam": "PHI",
+      "pickedSide": "away",
+      "modelProb": 0.621,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "Chicago Blackhawks",
+        "awayName": "Philadelphia Flyers",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-27T20:00:00Z"
+      },
+      "startTime": "2026-12-27T20:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-27-DAL-MTL",
+      "home": "MTL",
+      "away": "DAL",
+      "pickedTeam": "DAL",
+      "pickedSide": "away",
+      "modelProb": 0.6152,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "Montr\u00e9al Canadiens",
+        "awayName": "Dallas Stars",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-28T00:00:00Z"
+      },
+      "startTime": "2026-12-28T00:00:00Z",
+      "edge": 0.0
+    }
+  ]
+}
