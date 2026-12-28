@@ -1,0 +1,121 @@
+{
+  "sport": "NHL",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T21:51:46Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-12-28-TBL-CAR",
+      "home": "CAR",
+      "away": "TBL",
+      "pickedTeam": "CAR",
+      "pickedSide": "home",
+      "modelProb": 0.738,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Carolina Hurricanes",
+        "awayName": "Tampa Bay Lightning",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-29T00:00:00Z"
+      },
+      "startTime": "2026-12-29T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-28-DET-BUF",
+      "home": "BUF",
+      "away": "DET",
+      "pickedTeam": "BUF",
+      "pickedSide": "home",
+      "modelProb": 0.7028,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Buffalo Sabres",
+        "awayName": "Detroit Red Wings",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-29T00:00:00Z"
+      },
+      "startTime": "2026-12-29T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-28-SJS-WPG",
+      "home": "WPG",
+      "away": "SJS",
+      "pickedTeam": "WPG",
+      "pickedSide": "home",
+      "modelProb": 0.701,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Winnipeg Jets",
+        "awayName": "San Jose Sharks",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-29T00:00:00Z"
+      },
+      "startTime": "2026-12-29T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-28-VGK-MIN",
+      "home": "MIN",
+      "away": "VGK",
+      "pickedTeam": "MIN",
+      "pickedSide": "home",
+      "modelProb": 0.6953,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Minnesota Wild",
+        "awayName": "Vegas Golden Knights",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-28T19:00:00Z"
+      },
+      "startTime": "2026-12-28T19:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-28-EDM-WSH",
+      "home": "WSH",
+      "away": "EDM",
+      "pickedTeam": "EDM",
+      "pickedSide": "away",
+      "modelProb": 0.6411,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "Washington Capitals",
+        "awayName": "Edmonton Oilers",
+        "tier": "HIGH CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-29T00:00:00Z"
+      },
+      "startTime": "2026-12-29T00:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-28-LAK-VAN",
+      "home": "VAN",
+      "away": "LAK",
+      "pickedTeam": "LAK",
+      "pickedSide": "away",
+      "modelProb": 0.6084,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "Vancouver Canucks",
+        "awayName": "Los Angeles Kings",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-29T02:30:00Z"
+      },
+      "startTime": "2026-12-29T02:30:00Z",
+      "edge": 0.0
+    }
+  ]
+}
