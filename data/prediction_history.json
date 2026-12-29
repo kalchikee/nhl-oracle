@@ -70420,6 +70420,881 @@
         }
       ],
       "results_recorded": true
+    },
+    {
+      "date": "2026-12-29",
+      "predictions": [
+        {
+          "game_date": "2026-12-29",
+          "game_time_utc": "2026-12-30T00:00:00Z",
+          "home_team": "PIT",
+          "away_team": "CAR",
+          "home_name": "Pittsburgh Penguins",
+          "away_name": "Carolina Hurricanes",
+          "home_prob": 0.1637,
+          "away_prob": 0.8363,
+          "pick_team": "CAR",
+          "pick_prob": 0.8363,
+          "tier": "EXTREME CONVICTION",
+          "tier_emoji": "\ud83d\udd25",
+          "mc": {
+            "home_win_pct": 0.1692,
+            "home_reg_win_pct": 0.1341,
+            "away_win_pct": 0.8308,
+            "away_reg_win_pct": 0.7658,
+            "avg_total_goals": 7.1,
+            "home_shutout_pct": 0.0072,
+            "away_shutout_pct": 0.0926,
+            "most_likely_score": [
+              2,
+              4
+            ],
+            "lambda_home": 2.365,
+            "lambda_away": 4.79
+          },
+          "lr_prob": 0.1607,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Silovs",
+            "away": "Kochetkov",
+            "home_gsax": -9.21,
+            "away_gsax": 12.25
+          },
+          "features": {
+            "elo_diff": -171.8911,
+            "pts_pct_diff": -0.3684,
+            "pythagorean_diff": -0.3608,
+            "gf_pg_diff": -1.0526,
+            "ga_pg_diff": 1.4211,
+            "gd_pg_diff": -2.4737,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": -0.3151,
+            "l5_pts_diff": -0.3151,
+            "reg_win_pct_diff": -0.4737,
+            "home_split_diff": -0.2632,
+            "streak_diff": -4.0,
+            "xgf_pct_diff": -0.12,
+            "cf_pct_diff": -0.09,
+            "pdo_diff": -0.047,
+            "goalie_gsax_diff": -21.46,
+            "rest_days_diff": 46.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.1588
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2026-12-29",
+          "game_time_utc": "2026-12-30T02:00:00Z",
+          "home_team": "UTA",
+          "away_team": "NJD",
+          "home_name": "Utah Mammoth",
+          "away_name": "New Jersey Devils",
+          "home_prob": 0.283,
+          "away_prob": 0.717,
+          "pick_team": "NJD",
+          "pick_prob": 0.717,
+          "tier": "EXTREME CONVICTION",
+          "tier_emoji": "\ud83d\udd25",
+          "mc": {
+            "home_win_pct": 0.4026,
+            "home_reg_win_pct": 0.3332,
+            "away_win_pct": 0.5974,
+            "away_reg_win_pct": 0.514,
+            "avg_total_goals": 6.5,
+            "home_shutout_pct": 0.03,
+            "away_shutout_pct": 0.0523,
+            "most_likely_score": [
+              2,
+              3
+            ],
+            "lambda_home": 2.948,
+            "lambda_away": 3.549
+          },
+          "lr_prob": 0.2185,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Vejmelka",
+            "away": "Hellebuyck",
+            "home_gsax": -4.67,
+            "away_gsax": 5.25
+          },
+          "features": {
+            "elo_diff": -61.6198,
+            "pts_pct_diff": -0.1125,
+            "pythagorean_diff": -0.1807,
+            "gf_pg_diff": -0.75,
+            "ga_pg_diff": 0.475,
+            "gd_pg_diff": -1.225,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": -0.0619,
+            "l5_pts_diff": -0.0619,
+            "reg_win_pct_diff": -0.175,
+            "home_split_diff": 0.1076,
+            "streak_diff": 2.0,
+            "xgf_pct_diff": -0.03,
+            "cf_pct_diff": -0.02,
+            "pdo_diff": -0.0306,
+            "goalie_gsax_diff": -9.92,
+            "rest_days_diff": -17.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.3824
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2026-12-29",
+          "game_time_utc": "2026-12-30T01:00:00Z",
+          "home_team": "CHI",
+          "away_team": "VGK",
+          "home_name": "Chicago Blackhawks",
+          "away_name": "Vegas Golden Knights",
+          "home_prob": 0.3039,
+          "away_prob": 0.6961,
+          "pick_team": "VGK",
+          "pick_prob": 0.6961,
+          "tier": "EXTREME CONVICTION",
+          "tier_emoji": "\ud83d\udd25",
+          "mc": {
+            "home_win_pct": 0.315,
+            "home_reg_win_pct": 0.2558,
+            "away_win_pct": 0.685,
+            "away_reg_win_pct": 0.6017,
+            "avg_total_goals": 6.9,
+            "home_shutout_pct": 0.0196,
+            "away_shutout_pct": 0.058,
+            "most_likely_score": [
+              2,
+              4
+            ],
+            "lambda_home": 2.856,
+            "lambda_away": 4.027
+          },
+          "lr_prob": 0.2979,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Knight",
+            "away": "Hart",
+            "home_gsax": -4.94,
+            "away_gsax": -3.31
+          },
+          "features": {
+            "elo_diff": -154.831,
+            "pts_pct_diff": -0.2321,
+            "pythagorean_diff": -0.2412,
+            "gf_pg_diff": -0.8615,
+            "ga_pg_diff": 0.7068,
+            "gd_pg_diff": -1.5682,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": -0.2402,
+            "l5_pts_diff": -0.2402,
+            "reg_win_pct_diff": -0.1277,
+            "home_split_diff": -0.1,
+            "streak_diff": 2.0,
+            "xgf_pct_diff": -0.09,
+            "cf_pct_diff": -0.05,
+            "pdo_diff": -0.0198,
+            "goalie_gsax_diff": -1.63,
+            "rest_days_diff": 60.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.2794
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2026-12-29",
+          "game_time_utc": "2026-12-30T00:00:00Z",
+          "home_team": "NYR",
+          "away_team": "DET",
+          "home_name": "New York Rangers",
+          "away_name": "Detroit Red Wings",
+          "home_prob": 0.6578,
+          "away_prob": 0.3422,
+          "pick_team": "NYR",
+          "pick_prob": 0.6578,
+          "tier": "HIGH CONVICTION",
+          "tier_emoji": "\u2b50",
+          "mc": {
+            "home_win_pct": 0.6171,
+            "home_reg_win_pct": 0.5349,
+            "away_win_pct": 0.3829,
+            "away_reg_win_pct": 0.3151,
+            "avg_total_goals": 6.9,
+            "home_shutout_pct": 0.0505,
+            "away_shutout_pct": 0.0221,
+            "most_likely_score": [
+              3,
+              3
+            ],
+            "lambda_home": 3.837,
+            "lambda_away": 3.074
+          },
+          "lr_prob": 0.6797,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Garand",
+            "away": "Gibson",
+            "home_gsax": 3.74,
+            "away_gsax": -10.87
+          },
+          "features": {
+            "elo_diff": 52.3456,
+            "pts_pct_diff": 0.1026,
+            "pythagorean_diff": 0.005,
+            "gf_pg_diff": 0.0513,
+            "ga_pg_diff": 0.0256,
+            "gd_pg_diff": 0.0256,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": 0.0339,
+            "l5_pts_diff": 0.0339,
+            "reg_win_pct_diff": 0.1538,
+            "home_split_diff": 0.2306,
+            "streak_diff": 1.0,
+            "xgf_pct_diff": 0.01,
+            "cf_pct_diff": -0.03,
+            "pdo_diff": 0.0203,
+            "goalie_gsax_diff": 14.61,
+            "rest_days_diff": 0.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.6015
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2026-12-29",
+          "game_time_utc": "2026-12-30T00:00:00Z",
+          "home_team": "MTL",
+          "away_team": "CBJ",
+          "home_name": "Montr\u00e9al Canadiens",
+          "away_name": "Columbus Blue Jackets",
+          "home_prob": 0.6432,
+          "away_prob": 0.3568,
+          "pick_team": "MTL",
+          "pick_prob": 0.6432,
+          "tier": "HIGH CONVICTION",
+          "tier_emoji": "\u2b50",
+          "mc": {
+            "home_win_pct": 0.6277,
+            "home_reg_win_pct": 0.5403,
+            "away_win_pct": 0.3723,
+            "away_reg_win_pct": 0.3004,
+            "avg_total_goals": 6.0,
+            "home_shutout_pct": 0.0682,
+            "away_shutout_pct": 0.0335,
+            "most_likely_score": [
+              3,
+              2
+            ],
+            "lambda_home": 3.374,
+            "lambda_away": 2.64
+          },
+          "lr_prob": 0.6515,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Fowler",
+            "away": "Talbot",
+            "home_gsax": 11.22,
+            "away_gsax": 3.76
+          },
+          "features": {
+            "elo_diff": 54.8197,
+            "pts_pct_diff": 0.1,
+            "pythagorean_diff": 0.0719,
+            "gf_pg_diff": 0.0829,
+            "ga_pg_diff": -0.3671,
+            "gd_pg_diff": 0.45,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": 0.1,
+            "l5_pts_diff": 0.1,
+            "reg_win_pct_diff": 0.0895,
+            "home_split_diff": 0.0532,
+            "streak_diff": 2.5,
+            "xgf_pct_diff": 0.03,
+            "cf_pct_diff": 0.01,
+            "pdo_diff": 0.0117,
+            "goalie_gsax_diff": 7.46,
+            "rest_days_diff": -45.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.6
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2026-12-29",
+          "game_time_utc": "2026-12-30T00:00:00Z",
+          "home_team": "TBL",
+          "away_team": "NSH",
+          "home_name": "Tampa Bay Lightning",
+          "away_name": "Nashville Predators",
+          "home_prob": 0.3983,
+          "away_prob": 0.6017,
+          "pick_team": "NSH",
+          "pick_prob": 0.6017,
+          "tier": "STRONG",
+          "tier_emoji": "\u2705",
+          "mc": {
+            "home_win_pct": 0.4968,
+            "home_reg_win_pct": 0.4131,
+            "away_win_pct": 0.5032,
+            "away_reg_win_pct": 0.4174,
+            "avg_total_goals": 6.0,
+            "home_shutout_pct": 0.0492,
+            "away_shutout_pct": 0.0479,
+            "most_likely_score": [
+              3,
+              3
+            ],
+            "lambda_home": 2.968,
+            "lambda_away": 2.995
+          },
+          "lr_prob": 0.3452,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Vasilevskiy",
+            "away": "Saros",
+            "home_gsax": 5.07,
+            "away_gsax": 9.56
+          },
+          "features": {
+            "elo_diff": 18.5127,
+            "pts_pct_diff": -0.0513,
+            "pythagorean_diff": -0.0541,
+            "gf_pg_diff": -0.1795,
+            "ga_pg_diff": 0.1538,
+            "gd_pg_diff": -0.3333,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": -0.1407,
+            "l5_pts_diff": -0.1407,
+            "reg_win_pct_diff": 0.0256,
+            "home_split_diff": -0.0171,
+            "streak_diff": -1.5,
+            "xgf_pct_diff": 0.0,
+            "cf_pct_diff": 0.04,
+            "pdo_diff": -0.0253,
+            "goalie_gsax_diff": -4.49,
+            "rest_days_diff": -17.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.4466
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2026-12-29",
+          "game_time_utc": "2026-12-30T00:00:00Z",
+          "home_team": "OTT",
+          "away_team": "DAL",
+          "home_name": "Ottawa Senators",
+          "away_name": "Dallas Stars",
+          "home_prob": 0.5595,
+          "away_prob": 0.4405,
+          "pick_team": "OTT",
+          "pick_prob": 0.5595,
+          "tier": "LEAN",
+          "tier_emoji": "\ud83d\udcca",
+          "mc": {
+            "home_win_pct": 0.5174,
+            "home_reg_win_pct": 0.4204,
+            "away_win_pct": 0.4826,
+            "away_reg_win_pct": 0.3885,
+            "avg_total_goals": 4.9,
+            "home_shutout_pct": 0.0894,
+            "away_shutout_pct": 0.0866,
+            "most_likely_score": [
+              2,
+              2
+            ],
+            "lambda_home": 2.462,
+            "lambda_away": 2.396
+          },
+          "lr_prob": 0.5821,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Ullmark",
+            "away": "Oettinger",
+            "home_gsax": 14.76,
+            "away_gsax": 15.84
+          },
+          "features": {
+            "elo_diff": -18.9294,
+            "pts_pct_diff": 0.0187,
+            "pythagorean_diff": 0.0044,
+            "gf_pg_diff": 0.0457,
+            "ga_pg_diff": 0.0152,
+            "gd_pg_diff": 0.0305,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": 0.0328,
+            "l5_pts_diff": 0.0328,
+            "reg_win_pct_diff": 0.0804,
+            "home_split_diff": 0.0824,
+            "streak_diff": -0.5,
+            "xgf_pct_diff": 0.0,
+            "cf_pct_diff": -0.01,
+            "pdo_diff": 0.0124,
+            "goalie_gsax_diff": -1.08,
+            "rest_days_diff": 5.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.5204
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2026-12-29",
+          "game_time_utc": "2026-12-30T01:00:00Z",
+          "home_team": "CGY",
+          "away_team": "SJS",
+          "home_name": "Calgary Flames",
+          "away_name": "San Jose Sharks",
+          "home_prob": 0.4636,
+          "away_prob": 0.5364,
+          "pick_team": "SJS",
+          "pick_prob": 0.5364,
+          "tier": "COIN FLIP",
+          "tier_emoji": "\ud83e\ude99",
+          "mc": {
+            "home_win_pct": 0.474,
+            "home_reg_win_pct": 0.3999,
+            "away_win_pct": 0.526,
+            "away_reg_win_pct": 0.446,
+            "avg_total_goals": 7.0,
+            "home_shutout_pct": 0.0275,
+            "away_shutout_pct": 0.0311,
+            "most_likely_score": [
+              3,
+              3
+            ],
+            "lambda_home": 3.404,
+            "lambda_away": 3.56
+          },
+          "lr_prob": 0.458,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Wolf",
+            "away": "Askarov",
+            "home_gsax": -2.0,
+            "away_gsax": -2.7
+          },
+          "features": {
+            "elo_diff": 14.8408,
+            "pts_pct_diff": -0.0998,
+            "pythagorean_diff": -0.0875,
+            "gf_pg_diff": -0.5385,
+            "ga_pg_diff": -0.0311,
+            "gd_pg_diff": -0.5073,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": -0.2574,
+            "l5_pts_diff": -0.2799,
+            "reg_win_pct_diff": 0.0971,
+            "home_split_diff": 0.0217,
+            "streak_diff": -5.0,
+            "xgf_pct_diff": -0.02,
+            "cf_pct_diff": 0.0,
+            "pdo_diff": -0.0176,
+            "goalie_gsax_diff": 0.7,
+            "rest_days_diff": 0.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.4011
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2026-12-29",
+          "game_time_utc": "2026-12-30T02:40:00Z",
+          "home_team": "SEA",
+          "away_team": "PHI",
+          "home_name": "Seattle Kraken",
+          "away_name": "Philadelphia Flyers",
+          "home_prob": 0.4733,
+          "away_prob": 0.5267,
+          "pick_team": "PHI",
+          "pick_prob": 0.5267,
+          "tier": "COIN FLIP",
+          "tier_emoji": "\ud83e\ude99",
+          "mc": {
+            "home_win_pct": 0.3909,
+            "home_reg_win_pct": 0.3218,
+            "away_win_pct": 0.6091,
+            "away_reg_win_pct": 0.52,
+            "avg_total_goals": 6.2,
+            "home_shutout_pct": 0.0344,
+            "away_shutout_pct": 0.0591,
+            "most_likely_score": [
+              2,
+              3
+            ],
+            "lambda_home": 2.807,
+            "lambda_away": 3.424
+          },
+          "lr_prob": 0.5176,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Grubauer",
+            "away": "Woll",
+            "home_gsax": -2.91,
+            "away_gsax": -0.27
+          },
+          "features": {
+            "elo_diff": 16.5255,
+            "pts_pct_diff": 0.0514,
+            "pythagorean_diff": 0.0289,
+            "gf_pg_diff": 0.6639,
+            "ga_pg_diff": 0.5444,
+            "gd_pg_diff": 0.1194,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": -0.0167,
+            "l5_pts_diff": -0.0167,
+            "reg_win_pct_diff": 0.0083,
+            "home_split_diff": 0.1513,
+            "streak_diff": 0.0,
+            "xgf_pct_diff": -0.05,
+            "cf_pct_diff": -0.05,
+            "pdo_diff": 0.02,
+            "goalie_gsax_diff": -2.64,
+            "rest_days_diff": 23.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.5513
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2026-12-29",
+          "game_time_utc": "2026-12-30T03:00:00Z",
+          "home_team": "ANA",
+          "away_team": "TOR",
+          "home_name": "Anaheim Ducks",
+          "away_name": "Toronto Maple Leafs",
+          "home_prob": 0.4795,
+          "away_prob": 0.5205,
+          "pick_team": "TOR",
+          "pick_prob": 0.5205,
+          "tier": "COIN FLIP",
+          "tier_emoji": "\ud83e\ude99",
+          "mc": {
+            "home_win_pct": 0.5353,
+            "home_reg_win_pct": 0.4558,
+            "away_win_pct": 0.4647,
+            "away_reg_win_pct": 0.3928,
+            "avg_total_goals": 7.2,
+            "home_shutout_pct": 0.0283,
+            "away_shutout_pct": 0.0267,
+            "most_likely_score": [
+              3,
+              3
+            ],
+            "lambda_home": 3.701,
+            "lambda_away": 3.505
+          },
+          "lr_prob": 0.4494,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Dostal",
+            "away": "Bobrovsky",
+            "home_gsax": -12.67,
+            "away_gsax": -4.51
+          },
+          "features": {
+            "elo_diff": -19.5057,
+            "pts_pct_diff": 0.125,
+            "pythagorean_diff": 0.1045,
+            "gf_pg_diff": 0.85,
+            "ga_pg_diff": 0.2,
+            "gd_pg_diff": 0.65,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": 0.2488,
+            "l5_pts_diff": 0.2488,
+            "reg_win_pct_diff": 0.175,
+            "home_split_diff": 0.1067,
+            "streak_diff": 2.5,
+            "xgf_pct_diff": 0.03,
+            "cf_pct_diff": 0.04,
+            "pdo_diff": 0.0047,
+            "goalie_gsax_diff": -8.16,
+            "rest_days_diff": -29.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.6243
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2026-12-29",
+          "game_time_utc": "2026-12-30T02:00:00Z",
+          "home_team": "COL",
+          "away_team": "STL",
+          "home_name": "Colorado Avalanche",
+          "away_name": "St. Louis Blues",
+          "home_prob": 0.4899,
+          "away_prob": 0.5101,
+          "pick_team": "STL",
+          "pick_prob": 0.5101,
+          "tier": "COIN FLIP",
+          "tier_emoji": "\ud83e\ude99",
+          "mc": {
+            "home_win_pct": 0.5779,
+            "home_reg_win_pct": 0.491,
+            "away_win_pct": 0.4221,
+            "away_reg_win_pct": 0.3449,
+            "avg_total_goals": 5.9,
+            "home_shutout_pct": 0.0607,
+            "away_shutout_pct": 0.0429,
+            "most_likely_score": [
+              3,
+              2
+            ],
+            "lambda_home": 3.197,
+            "lambda_away": 2.745
+          },
+          "lr_prob": 0.4426,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Blackwood",
+            "away": "Hofer",
+            "home_gsax": 2.27,
+            "away_gsax": 18.16
+          },
+          "features": {
+            "elo_diff": 67.7576,
+            "pts_pct_diff": 0.0872,
+            "pythagorean_diff": 0.1308,
+            "gf_pg_diff": 0.4878,
+            "ga_pg_diff": -0.4101,
+            "gd_pg_diff": 0.898,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": 0.0704,
+            "l5_pts_diff": 0.0704,
+            "reg_win_pct_diff": 0.0615,
+            "home_split_diff": 0.2515,
+            "streak_diff": 0.0,
+            "xgf_pct_diff": 0.07,
+            "cf_pct_diff": 0.07,
+            "pdo_diff": -0.0027,
+            "goalie_gsax_diff": -15.89,
+            "rest_days_diff": -40.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.5916
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        }
+      ],
+      "results_recorded": false
     }
   ],
   "season_record": {
