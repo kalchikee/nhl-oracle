@@ -1,0 +1,64 @@
+{
+  "sport": "NHL",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T18:54:18Z",
+  "picks": [
+    {
+      "gameId": "nhl-2026-12-30-EDM-BOS",
+      "home": "BOS",
+      "away": "EDM",
+      "pickedTeam": "EDM",
+      "pickedSide": "away",
+      "modelProb": 0.7027,
+      "confidenceTier": "high",
+      "extra": {
+        "homeName": "Boston Bruins",
+        "awayName": "Edmonton Oilers",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-31T00:30:00Z"
+      },
+      "startTime": "2026-12-31T00:30:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-30-WSH-NYI",
+      "home": "NYI",
+      "away": "WSH",
+      "pickedTeam": "NYI",
+      "pickedSide": "home",
+      "modelProb": 0.6351,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "New York Islanders",
+        "awayName": "Washington Capitals",
+        "tier": "HIGH CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-30T21:00:00Z"
+      },
+      "startTime": "2026-12-30T21:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2026-12-30-BUF-FLA",
+      "home": "FLA",
+      "away": "BUF",
+      "pickedTeam": "FLA",
+      "pickedSide": "home",
+      "modelProb": 0.6206,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "Florida Panthers",
+        "awayName": "Buffalo Sabres",
+        "tier": "STRONG",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2026-12-31T00:00:00Z"
+      },
+      "startTime": "2026-12-31T00:00:00Z",
+      "edge": 0.0
+    }
+  ]
+}
