@@ -72430,6 +72430,407 @@
         }
       ],
       "results_recorded": true
+    },
+    {
+      "date": "2027-01-01",
+      "predictions": [
+        {
+          "game_date": "2027-01-01",
+          "game_time_utc": "2027-01-01T23:00:00Z",
+          "home_team": "PIT",
+          "away_team": "MIN",
+          "home_name": "Pittsburgh Penguins",
+          "away_name": "Minnesota Wild",
+          "home_prob": 0.1786,
+          "away_prob": 0.8214,
+          "pick_team": "MIN",
+          "pick_prob": 0.8214,
+          "tier": "EXTREME CONVICTION",
+          "tier_emoji": "\ud83d\udd25",
+          "mc": {
+            "home_win_pct": 0.2395,
+            "home_reg_win_pct": 0.1926,
+            "away_win_pct": 0.7605,
+            "away_reg_win_pct": 0.6824,
+            "avg_total_goals": 6.9,
+            "home_shutout_pct": 0.0141,
+            "away_shutout_pct": 0.075,
+            "most_likely_score": [
+              2,
+              4
+            ],
+            "lambda_home": 2.561,
+            "lambda_away": 4.31
+          },
+          "lr_prob": 0.1458,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Silovs",
+            "away": "Wallstedt",
+            "home_gsax": -10.64,
+            "away_gsax": 7.75
+          },
+          "features": {
+            "elo_diff": -86.8354,
+            "pts_pct_diff": -0.2826,
+            "pythagorean_diff": -0.1965,
+            "gf_pg_diff": -0.339,
+            "ga_pg_diff": 0.9439,
+            "gd_pg_diff": -1.2829,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": -0.2004,
+            "l5_pts_diff": -0.2004,
+            "reg_win_pct_diff": -0.3372,
+            "home_split_diff": -0.2284,
+            "streak_diff": -5.0,
+            "xgf_pct_diff": -0.08,
+            "cf_pct_diff": -0.03,
+            "pdo_diff": -0.0304,
+            "goalie_gsax_diff": -18.39,
+            "rest_days_diff": 14.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.2354
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2027-01-01",
+          "game_time_utc": "2027-01-01T21:00:00Z",
+          "home_team": "ANA",
+          "away_team": "NJD",
+          "home_name": "Anaheim Ducks",
+          "away_name": "New Jersey Devils",
+          "home_prob": 0.2272,
+          "away_prob": 0.7728,
+          "pick_team": "NJD",
+          "pick_prob": 0.7728,
+          "tier": "EXTREME CONVICTION",
+          "tier_emoji": "\ud83d\udd25",
+          "mc": {
+            "home_win_pct": 0.2819,
+            "home_reg_win_pct": 0.2277,
+            "away_win_pct": 0.7181,
+            "away_reg_win_pct": 0.6372,
+            "avg_total_goals": 7.1,
+            "home_shutout_pct": 0.0158,
+            "away_shutout_pct": 0.0584,
+            "most_likely_score": [
+              2,
+              3
+            ],
+            "lambda_home": 2.807,
+            "lambda_away": 4.288
+          },
+          "lr_prob": 0.1978,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Dostal",
+            "away": "Hellebuyck",
+            "home_gsax": -12.89,
+            "away_gsax": 4.21
+          },
+          "features": {
+            "elo_diff": -70.1501,
+            "pts_pct_diff": -0.1585,
+            "pythagorean_diff": -0.1384,
+            "gf_pg_diff": -0.2439,
+            "ga_pg_diff": 0.7073,
+            "gd_pg_diff": -0.9512,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": -0.0197,
+            "l5_pts_diff": 0.1153,
+            "reg_win_pct_diff": -0.0976,
+            "home_split_diff": -0.0289,
+            "streak_diff": 4.0,
+            "xgf_pct_diff": -0.06,
+            "cf_pct_diff": -0.04,
+            "pdo_diff": -0.0175,
+            "goalie_gsax_diff": -17.1,
+            "rest_days_diff": -30.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.3415
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2027-01-01",
+          "game_time_utc": "2027-01-01T20:00:00Z",
+          "home_team": "CHI",
+          "away_team": "BOS",
+          "home_name": "Chicago Blackhawks",
+          "away_name": "Boston Bruins",
+          "home_prob": 0.3448,
+          "away_prob": 0.6552,
+          "pick_team": "BOS",
+          "pick_prob": 0.6552,
+          "tier": "HIGH CONVICTION",
+          "tier_emoji": "\u2b50",
+          "mc": {
+            "home_win_pct": 0.4155,
+            "home_reg_win_pct": 0.3452,
+            "away_win_pct": 0.5845,
+            "away_reg_win_pct": 0.5043,
+            "avg_total_goals": 7.1,
+            "home_shutout_pct": 0.0228,
+            "away_shutout_pct": 0.036,
+            "most_likely_score": [
+              3,
+              3
+            ],
+            "lambda_home": 3.316,
+            "lambda_away": 3.787
+          },
+          "lr_prob": 0.3067,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Knight",
+            "away": "Swayman",
+            "home_gsax": -6.93,
+            "away_gsax": -4.84
+          },
+          "features": {
+            "elo_diff": -127.9431,
+            "pts_pct_diff": -0.1428,
+            "pythagorean_diff": -0.2238,
+            "gf_pg_diff": -0.825,
+            "ga_pg_diff": 0.6395,
+            "gd_pg_diff": -1.4645,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": -0.1235,
+            "l5_pts_diff": -0.1235,
+            "reg_win_pct_diff": -0.1105,
+            "home_split_diff": -0.0563,
+            "streak_diff": 0.0,
+            "xgf_pct_diff": -0.04,
+            "cf_pct_diff": -0.02,
+            "pdo_diff": -0.0337,
+            "goalie_gsax_diff": -2.09,
+            "rest_days_diff": 16.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.3595
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2027-01-01",
+          "game_time_utc": "2027-01-01T21:00:00Z",
+          "home_team": "SJS",
+          "away_team": "PHI",
+          "home_name": "San Jose Sharks",
+          "away_name": "Philadelphia Flyers",
+          "home_prob": 0.4007,
+          "away_prob": 0.5993,
+          "pick_team": "PHI",
+          "pick_prob": 0.5993,
+          "tier": "LEAN",
+          "tier_emoji": "\ud83d\udcca",
+          "mc": {
+            "home_win_pct": 0.4398,
+            "home_reg_win_pct": 0.3651,
+            "away_win_pct": 0.5602,
+            "away_reg_win_pct": 0.4779,
+            "avg_total_goals": 6.5,
+            "home_shutout_pct": 0.03,
+            "away_shutout_pct": 0.0424,
+            "most_likely_score": [
+              3,
+              3
+            ],
+            "lambda_home": 3.072,
+            "lambda_away": 3.41
+          },
+          "lr_prob": 0.3797,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Askarov",
+            "away": "Woll",
+            "home_gsax": -2.7,
+            "away_gsax": -0.26
+          },
+          "features": {
+            "elo_diff": -32.7314,
+            "pts_pct_diff": 0.072,
+            "pythagorean_diff": -0.0224,
+            "gf_pg_diff": 0.2706,
+            "ga_pg_diff": 0.4816,
+            "gd_pg_diff": -0.211,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": 0.1521,
+            "l5_pts_diff": 0.1521,
+            "reg_win_pct_diff": -0.0613,
+            "home_split_diff": 0.2481,
+            "streak_diff": 1.0,
+            "xgf_pct_diff": -0.03,
+            "cf_pct_diff": 0.0,
+            "pdo_diff": -0.008,
+            "goalie_gsax_diff": -2.44,
+            "rest_days_diff": 23.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.5717
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        },
+        {
+          "game_date": "2027-01-01",
+          "game_time_utc": "2027-01-01T19:00:00Z",
+          "home_team": "NSH",
+          "away_team": "FLA",
+          "home_name": "Nashville Predators",
+          "away_name": "Florida Panthers",
+          "home_prob": 0.5913,
+          "away_prob": 0.4087,
+          "pick_team": "NSH",
+          "pick_prob": 0.5913,
+          "tier": "LEAN",
+          "tier_emoji": "\ud83d\udcca",
+          "mc": {
+            "home_win_pct": 0.5152,
+            "home_reg_win_pct": 0.4295,
+            "away_win_pct": 0.4848,
+            "away_reg_win_pct": 0.3998,
+            "avg_total_goals": 6.0,
+            "home_shutout_pct": 0.0529,
+            "away_shutout_pct": 0.0473,
+            "most_likely_score": [
+              3,
+              3
+            ],
+            "lambda_home": 3.046,
+            "lambda_away": 2.951
+          },
+          "lr_prob": 0.6323,
+          "vegas_implied_home": null,
+          "recommend_bet": false,
+          "edge": 0.0,
+          "odds": {},
+          "injuries": {
+            "home": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            },
+            "away": {
+              "n_injured": 0,
+              "impact": 0,
+              "players": []
+            }
+          },
+          "goalies": {
+            "home": "Saros",
+            "away": "Markstrom",
+            "home_gsax": 7.97,
+            "away_gsax": 8.84
+          },
+          "features": {
+            "elo_diff": -68.6588,
+            "pts_pct_diff": -0.025,
+            "pythagorean_diff": -0.0354,
+            "gf_pg_diff": -0.125,
+            "ga_pg_diff": 0.1,
+            "gd_pg_diff": -0.225,
+            "pp_pct_diff": 0.0,
+            "pk_pct_diff": 0.0,
+            "l10_pts_diff": -0.0587,
+            "l5_pts_diff": -0.0587,
+            "reg_win_pct_diff": -0.075,
+            "home_split_diff": -0.0347,
+            "streak_diff": -2.0,
+            "xgf_pct_diff": 0.0,
+            "cf_pct_diff": -0.04,
+            "pdo_diff": 0.0116,
+            "goalie_gsax_diff": -0.87,
+            "rest_days_diff": -1.0,
+            "b2b_home": 0.0,
+            "b2b_away": 0.0,
+            "is_home": 1.0,
+            "log5_prob": 0.4725
+          },
+          "b2b_home": false,
+          "b2b_away": false,
+          "model_used": "ensemble_lr+xgb"
+        }
+      ],
+      "results_recorded": false
     }
   ],
   "season_record": {

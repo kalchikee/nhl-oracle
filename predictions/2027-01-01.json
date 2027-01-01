@@ -1,0 +1,102 @@
+{
+  "sport": "NHL",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T19:16:24Z",
+  "picks": [
+    {
+      "gameId": "nhl-2027-01-01-MIN-PIT",
+      "home": "PIT",
+      "away": "MIN",
+      "pickedTeam": "MIN",
+      "pickedSide": "away",
+      "modelProb": 0.8214,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Pittsburgh Penguins",
+        "awayName": "Minnesota Wild",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2027-01-01T23:00:00Z"
+      },
+      "startTime": "2027-01-01T23:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2027-01-01-NJD-ANA",
+      "home": "ANA",
+      "away": "NJD",
+      "pickedTeam": "NJD",
+      "pickedSide": "away",
+      "modelProb": 0.7728,
+      "confidenceTier": "extreme",
+      "extra": {
+        "homeName": "Anaheim Ducks",
+        "awayName": "New Jersey Devils",
+        "tier": "EXTREME CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2027-01-01T21:00:00Z"
+      },
+      "startTime": "2027-01-01T21:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2027-01-01-BOS-CHI",
+      "home": "CHI",
+      "away": "BOS",
+      "pickedTeam": "BOS",
+      "pickedSide": "away",
+      "modelProb": 0.6552,
+      "confidenceTier": "medium",
+      "extra": {
+        "homeName": "Chicago Blackhawks",
+        "awayName": "Boston Bruins",
+        "tier": "HIGH CONVICTION",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2027-01-01T20:00:00Z"
+      },
+      "startTime": "2027-01-01T20:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2027-01-01-PHI-SJS",
+      "home": "SJS",
+      "away": "PHI",
+      "pickedTeam": "PHI",
+      "pickedSide": "away",
+      "modelProb": 0.5993,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "San Jose Sharks",
+        "awayName": "Philadelphia Flyers",
+        "tier": "LEAN",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2027-01-01T21:00:00Z"
+      },
+      "startTime": "2027-01-01T21:00:00Z",
+      "edge": 0.0
+    },
+    {
+      "gameId": "nhl-2027-01-01-FLA-NSH",
+      "home": "NSH",
+      "away": "FLA",
+      "pickedTeam": "NSH",
+      "pickedSide": "home",
+      "modelProb": 0.5913,
+      "confidenceTier": "low",
+      "extra": {
+        "homeName": "Nashville Predators",
+        "awayName": "Florida Panthers",
+        "tier": "LEAN",
+        "modelUsed": "ensemble_lr+xgb",
+        "recommendBet": false,
+        "gameTimeUtc": "2027-01-01T19:00:00Z"
+      },
+      "startTime": "2027-01-01T19:00:00Z",
+      "edge": 0.0
+    }
+  ]
+}
